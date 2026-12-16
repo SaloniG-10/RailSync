@@ -1,2 +1,2 @@
 # RailSync
-Rail-Sync – AI-Powered Automatic Block Planning for Indian Railways
+AI-Powered Automatic Block Planning for Indian Railways
